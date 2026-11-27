@@ -30,6 +30,14 @@ ips:
 screen-mobile:
 	scrcpy --window-x 1950 --window-height 850
 
+keep-awake:
+	@echo "${YELLOW}Keeping the Mac running with the lid closed${COLOR_OFF}"
+	sudo pmset disablesleep 1
+
+restore-sleep:
+	@echo "${YELLOW}Restoring default sleep behaviour${COLOR_OFF}"
+	sudo pmset disablesleep 0
+
 clean-node-modules:
 	@npx npkill
 
